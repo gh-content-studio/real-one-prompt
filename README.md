@@ -7,6 +7,7 @@ We build with AI every day and we make expensive mistakes. Each file here is one
 | Project | What you get |
 |---|---|
 | [Build my finance team](finance-team.md) | Bank exports and receipts go in, real numbers come out: what you earned, spent and owe, missing receipts, price jumps, 13 weeks of cash. 9 chapters, 22 traps |
+| [Build my own Jarvis](your-own-jarvis.md) | One chief you talk to, a team of agents behind it, a clock, a guard and your yes. Six steps, from the first four agents to a growth test with 1,000. 10 chapters, 25 traps |
 
 ## How to use a prompt
 
